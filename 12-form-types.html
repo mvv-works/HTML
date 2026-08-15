@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width , initial-scale=1.0">
+        <title>Forms</title>
+    </head>
+
+    <body>
+        <h1>Input type of forms</h1>
+        <form>
+            <label for="name">Your name:</label>
+            <input type="text" name="name" id="name" placeholder="full name" required>
+
+            <br>
+            <label for="pw">Password:</label>
+            <input type="password" name="password" id="pw" placeholder="password">
+
+            <br>
+            <label for="email">Email:</label>
+            <input type="email" name="email" id="email" placeholder="example@gmail.com">
+
+            <br>
+            <label for="number">Number:</label>
+            <input type="number" name="number" id="number" place="phno">
+
+            <br>
+            <label for="date">Date of birth:</label>
+            <input type="date" name="date" id="date">
+
+            <br>
+            <label for="color">Pick your favourite color:</label>
+            <input type="color" name="color" id="color" value="#ff0000">
+
+            <br>
+            <label for="resume">Uplode your resume:</label>
+            <input type="file" name="resume" id="resume">
+
+            <br>
+            <label><input type="radio" name="gender" value="male">Male</label>
+            <label><input type="radio" name="gender" value="female">Female</label>
+            <label><input type="radio" name="gender" value="other">Other</label>
+
+            <br>
+            <label><input type="checkbox" name="hobby" value="reading">Reading</label>
+            <label><input type="checkbox" name="hobby" value="music">Music</label>
+            <label><input type="checkbox" name="hobby" value="gaming">Gaming</label>
+            <label><input type="checkbox" name="hobby" value="coding">Coding</label>
+
+            <br>
+            <button type="submit">Sign Up</button>
+
+            <br>
+            <button type="reset"> click here to reset </button>
+
+            <br>
+            <button type="button">click me</button>
+        </form>
+
+        <form>
+            <fieldset>
+                <legend>Personal Information</legend>
+
+                <label for="name">Name:</label>
+                <input type="text" name="name" id="name" required>
+
+                <br><br>
+                <label for="email">Email:</label>
+                <input type="email" name="email" id="email" placeholder="example@gmail.com">
+            </fieldset>
+
+            <fieldset>
+                <legend>Account Details</legend>
+
+                <label for="pw">Password:</label>
+                <input type="password" name="password" id="pw" required>
+
+                <br><br>
+                <label for="color">Colour:</label>
+                <input type="color" name="color" id="color">
+
+                <br><br>
+                <label for="volume">Volume:</label>
+                <input type="range" name="volume" id="volume" min="0" max="100" value="50">
+            </fieldset>
+
+            <br>
+            <button type="submit">Submit</button>
+            <button type="reset">click here to reset</button>
+        </form>
+    </body>
+
+</html>
